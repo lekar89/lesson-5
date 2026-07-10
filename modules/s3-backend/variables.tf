@@ -1,10 +1,9 @@
 variable "bucket_name" {
-  description = "The name of the S3 bucket for Terraform state"
+  description = "Назва S3-бакета для зберігання Terraform state"
   type        = string
 }
 
 variable "table_name" {
-  description = "The name of the DynamoDB table for Terraform locks"
+  description = "Назва DynamoDB таблиці для Terraform state locking"
   type        = string
 }
-

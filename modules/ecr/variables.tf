@@ -1,8 +1,11 @@
 variable "ecr_name" {
-  type = string
+  description = "Назва ECR репозиторію"
+  type        = string
 }
 
+
 variable "scan_on_push" {
-  type    = bool
-  default = true
+  description = "Увімкнути автоматичне сканування Docker images після push"
+  type        = bool
+  default     = true
 }
